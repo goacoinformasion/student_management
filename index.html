@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Fee Management</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="login-shell">
+    <section class="login-visual">
+      <div class="brand-mark">SF</div>
+      <h1>Student Fee Management</h1>
+      <p>View your family's fee details and payment history in one place.</p>
+    </section>
+    <section class="login-card">
+      <div id="parentLoginView">
+        <p class="eyebrow">Family portal</p>
+        <h2>Parent login</h2>
+        <form id="parentLoginForm" class="form-stack">
+          <label>Registered mobile number<input id="parentMobile" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" autocomplete="tel" required></label>
+          <label>Parent ID<input id="parentId" autocomplete="username" placeholder="ID provided by your teacher" required></label>
+          <button class="btn btn-primary" type="submit">Open family account</button>
+        </form>
+        <p class="demo-note">Enter the mobile number and Parent ID provided by your teacher.</p>
+        <button class="link-button" id="showAdminLogin" type="button">Admin login</button>
+      </div>
+      <div id="adminLoginView" class="hidden">
+        <p class="eyebrow">Administration</p>
+        <h2>Admin login</h2>
+        <form id="adminLoginForm" class="form-stack">
+          <label>Username<input id="adminUsername" autocomplete="username" required></label>
+          <label>Password<input id="adminPassword" type="password" autocomplete="current-password" required></label>
+          <button class="btn btn-primary" type="submit">Login to dashboard</button>
+        </form>
+        <p class="demo-note">Demo: <strong>admin</strong> / <strong>admin123</strong></p>
+        <button class="link-button" id="showParentLogin" type="button">Parent / Student login</button>
+      </div>
+    </section>
+  </main>
+  <div id="toastRoot" class="toast-root"></div>
+  <script src="js/utils.js"></script>
+  <script src="js/github.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

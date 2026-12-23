@@ -5,7 +5,7 @@
         "monthlyDueDay": 10,
         "timezone": "Asia/Kolkata",
         "github": {
-            "owner": "",
+            "owner": "goacoinformasion",
             "repo": "student_management",
             "branch": "main",
             "basePath": "data",

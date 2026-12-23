@@ -10,7 +10,7 @@
             "branch": "main",
             "basePath": "data",
             "proxyUrl": "",
-            "demoMode": true
+            "demoMode": false
         },
         "admin": {
             "username": "admin",

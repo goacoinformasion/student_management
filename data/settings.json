@@ -1,0 +1,20 @@
+{
+    "settings": {
+        "schoolName": "Student Fee Management",
+        "defaultMonthlyFee": 300,
+        "monthlyDueDay": 10,
+        "timezone": "Asia/Kolkata",
+        "github": {
+            "owner": "",
+            "repo": "student_management",
+            "branch": "main",
+            "basePath": "data",
+            "proxyUrl": "",
+            "demoMode": true
+        },
+        "admin": {
+            "username": "admin",
+            "password": "admin123"
+        }
+    }
+}
